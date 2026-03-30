@@ -37,7 +37,7 @@ MONGODB_URI=your_mongodb_connection_string
 ```
 
 ## 🚀 Live Demo
-[Click here](https://b-p01-10-12-20205.onrender.com)
+[Click here to visit](https://alankrithanaturals-gamma.vercel.app/)
 
 ## 📬 Contact
 For appointments or enquiries, contact us through the website.
